@@ -1,0 +1,67 @@
+{
+  "non_finite": {
+    "nan": 0,
+    "inf": 0
+  },
+  "duplicates": {
+    "rows": 847447,
+    "duplicate_rows": 342424,
+    "duplicate_fraction": 0.4040653869799527,
+    "feature_vectors_with_conflicting_labels": 2,
+    "rows_with_conflicting_labels": 137784
+  },
+  "temporal_test_rows_seen_in_train": {
+    "test_rows": 110126,
+    "test_rows_seen_in_train": 23670,
+    "fraction": 0.21493561919982565
+  },
+  "constant_features_in_train": [],
+  "top_single_feature_auc": [
+    {
+      "feature": "HpHp_L0.01_radius",
+      "auc": 0.9155967916106809
+    },
+    {
+      "feature": "HpHp_L0.01_weight",
+      "auc": 0.9011870788226751
+    },
+    {
+      "feature": "HpHp_L0.01_std",
+      "auc": 0.8943864627418814
+    },
+    {
+      "feature": "HpHp_L0.1_radius",
+      "auc": 0.8832469491009132
+    },
+    {
+      "feature": "HpHp_L0.1_weight",
+      "auc": 0.8593125837740907
+    },
+    {
+      "feature": "HH_L0.01_radius",
+      "auc": 0.850943450753443
+    },
+    {
+      "feature": "HpHp_L1_radius",
+      "auc": 0.8469359039793214
+    },
+    {
+      "feature": "HpHp_L0.1_std",
+      "auc": 0.8414496729965834
+    },
+    {
+      "feature": "HH_L0.01_std",
+      "auc": 0.8381253211020682
+    },
+    {
+      "feature": "HH_L0.1_radius",
+      "auc": 0.7971395891621944
+    }
+  ],
+  "metadata_excluded_from_features": true,
+  "random_test_rows_seen_in_train": {
+    "test_rows": 127118,
+    "test_rows_seen_in_train": 46598,
+    "fraction": 0.36657279063547255
+  }
+}

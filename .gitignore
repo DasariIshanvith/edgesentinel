@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# dataset (re-create with: python -m edgesentinel.data.download)
+data/
+# large / superseded artefacts; small trained models are committed so the demo runs from a clone
+models/device_profiles.joblib
+models/*_with_artifacts.json
+reports/_superseded/
+reports/logs/
+reports/logs_run_all.txt
+reports/download.log
+*.egg-info/

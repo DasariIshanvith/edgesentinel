@@ -1,0 +1,272 @@
+{
+  "before_artifact_fix": {
+    "stability_noise_1pct": {
+      "noise": 0.01,
+      "repeats": 5,
+      "k": 3,
+      "rows": 2000,
+      "topk_overlap_mean": 0.8931,
+      "topk_overlap_p10": 0.6666666666666666,
+      "spearman_abs_shap_mean": 0.9737331052579659,
+      "prediction_flip_rate": 0.2152
+    },
+    "artifact_share_of_attribution": 0.44710540771484375,
+    "single_feature_culprits": {
+      "HH_jit_L5_mean": 1.0
+    },
+    "flipped_alerts_by_class": {
+      "gafgyt_udp": 225,
+      "gafgyt_tcp": 210
+    }
+  },
+  "global_importance": [
+    {
+      "feature": "H_L0.01_weight",
+      "mean_abs_shap": 2.798750162124634,
+      "description": "packet rate of traffic sent from the device's IP, over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L0.1_weight",
+      "mean_abs_shap": 2.245391845703125,
+      "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~10 s"
+    },
+    {
+      "feature": "HpHp_L0.01_weight",
+      "mean_abs_shap": 1.309201717376709,
+      "description": "packet rate of traffic on a single connection (IP:port to IP:port), over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L0.01_weight",
+      "mean_abs_shap": 1.2578927278518677,
+      "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~1 min"
+    },
+    {
+      "feature": "H_L0.1_weight",
+      "mean_abs_shap": 1.0963327884674072,
+      "description": "packet rate of traffic sent from the device's IP, over the last ~10 s"
+    },
+    {
+      "feature": "H_L0.01_variance",
+      "mean_abs_shap": 0.6190919876098633,
+      "description": "variation in packet size of traffic sent from the device's IP, over the last ~1 min"
+    },
+    {
+      "feature": "HH_L0.01_weight",
+      "mean_abs_shap": 0.60193932056427,
+      "description": "packet rate of traffic between the device and one destination host, over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L1_weight",
+      "mean_abs_shap": 0.4589107036590576,
+      "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~1.5 s"
+    },
+    {
+      "feature": "HH_L0.01_radius",
+      "mean_abs_shap": 0.40759333968162537,
+      "description": "combined size variation in both directions of traffic between the device and one destination host, over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L0.01_variance",
+      "mean_abs_shap": 0.35261601209640503,
+      "description": "variation in packet size of traffic sent by the device (same MAC and IP), over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L0.01_mean",
+      "mean_abs_shap": 0.2971504032611847,
+      "description": "average packet size of traffic sent by the device (same MAC and IP), over the last ~1 min"
+    },
+    {
+      "feature": "HH_L5_radius",
+      "mean_abs_shap": 0.23270349204540253,
+      "description": "combined size variation in both directions of traffic between the device and one destination host, over the last ~100 ms"
+    },
+    {
+      "feature": "HpHp_L0.01_radius",
+      "mean_abs_shap": 0.18274353444576263,
+      "description": "combined size variation in both directions of traffic on a single connection (IP:port to IP:port), over the last ~1 min"
+    },
+    {
+      "feature": "HH_jit_L0.01_weight",
+      "mean_abs_shap": 0.13952486217021942,
+      "description": "packet rate of traffic between the device and one destination host, over the last ~1 min"
+    },
+    {
+      "feature": "HH_L0.01_std",
+      "mean_abs_shap": 0.13729192316532135,
+      "description": "variation in packet size of traffic between the device and one destination host, over the last ~1 min"
+    },
+    {
+      "feature": "MI_dir_L5_weight",
+      "mean_abs_shap": 0.1342206597328186,
+      "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~100 ms"
+    },
+    {
+      "feature": "MI_dir_L0.1_mean",
+      "mean_abs_shap": 0.1310408115386963,
+      "description": "average packet size of traffic sent by the device (same MAC and IP), over the last ~10 s"
+    },
+    {
+      "feature": "HH_L5_magnitude",
+      "mean_abs_shap": 0.12875306606292725,
+      "description": "combined packet size in both directions of traffic between the device and one destination host, over the last ~100 ms"
+    },
+    {
+      "feature": "HpHp_L0.01_std",
+      "mean_abs_shap": 0.12752783298492432,
+      "description": "variation in packet size of traffic on a single connection (IP:port to IP:port), over the last ~1 min"
+    },
+    {
+      "feature": "HH_L0.01_covariance",
+      "mean_abs_shap": 0.10837648063898087,
+      "description": "size covariance between directions of traffic between the device and one destination host, over the last ~1 min"
+    }
+  ],
+  "importance_by_stream": {
+    "MI_dir": 0.36438801675103605,
+    "H": 0.3353510490123881,
+    "HH": 0.15414065755248885,
+    "HpHp": 0.13473976464410953,
+    "HH_jit": 0.011380405350791989
+  },
+  "importance_by_window": {
+    "1 min": 0.6023462993216526,
+    "10 s": 0.27233725337418946,
+    "100 ms": 0.05819664227965404,
+    "1.5 s": 0.049398049170576996,
+    "500 ms": 0.017721649164741393
+  },
+  "stability": {
+    "noise_0.01": {
+      "noise": 0.01,
+      "repeats": 5,
+      "k": 3,
+      "rows": 2000,
+      "topk_overlap_mean": 0.8358333333333332,
+      "topk_overlap_p10": 0.5333333333333333,
+      "spearman_abs_shap_mean": 0.9814651402268181,
+      "prediction_flip_rate": 0.0792
+    },
+    "noise_0.05": {
+      "noise": 0.05,
+      "repeats": 5,
+      "k": 3,
+      "rows": 2000,
+      "topk_overlap_mean": 0.8134,
+      "topk_overlap_p10": 0.4666666666666666,
+      "spearman_abs_shap_mean": 0.9659103999462136,
+      "prediction_flip_rate": 0.1134
+    }
+  },
+  "fidelity": {
+    "k_1": {
+      "k": 1,
+      "rows": 2000,
+      "mean_p_attack": 0.999788224697113,
+      "drop_top_k": 0.09474821388721466,
+      "drop_random_k": 0.00408329488709569,
+      "alerts_cleared_top_k": 0.0,
+      "alerts_cleared_random_k": 0.0
+    },
+    "k_3": {
+      "k": 3,
+      "rows": 2000,
+      "mean_p_attack": 0.999788224697113,
+      "drop_top_k": 0.5535873770713806,
+      "drop_random_k": 0.010449440218508244,
+      "alerts_cleared_top_k": 0.5965,
+      "alerts_cleared_random_k": 0.0055
+    },
+    "k_5": {
+      "k": 5,
+      "rows": 2000,
+      "mean_p_attack": 0.999788224697113,
+      "drop_top_k": 0.8821543455123901,
+      "drop_random_k": 0.02553059533238411,
+      "alerts_cleared_top_k": 0.897,
+      "alerts_cleared_random_k": 0.022
+    },
+    "k_10": {
+      "k": 10,
+      "rows": 2000,
+      "mean_p_attack": 0.999788224697113,
+      "drop_top_k": 0.9990478754043579,
+      "drop_random_k": 0.06318061798810959,
+      "alerts_cleared_top_k": 1.0,
+      "alerts_cleared_random_k": 0.063
+    }
+  },
+  "examples": [
+    {
+      "device": "Philips_B120N10_Baby_Monitor",
+      "true_class": "gafgyt_junk",
+      "p_attack": 0.9999775886535645,
+      "reasons": [
+        {
+          "feature": "H_L0.01_weight",
+          "description": "packet rate of traffic sent from the device's IP, over the last ~1 min",
+          "value": 23606.130859375,
+          "typical_benign": 99.52416229248047,
+          "direction": "higher",
+          "contribution": 3.941162586212158
+        },
+        {
+          "feature": "MI_dir_L0.1_weight",
+          "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~10 s",
+          "value": 7369.74560546875,
+          "typical_benign": 10.516223907470703,
+          "direction": "higher",
+          "contribution": 3.255314588546753
+        },
+        {
+          "feature": "H_L0.1_weight",
+          "description": "packet rate of traffic sent from the device's IP, over the last ~10 s",
+          "value": 7369.74560546875,
+          "typical_benign": 10.516223907470703,
+          "direction": "higher",
+          "contribution": 1.9270117282867432
+        }
+      ]
+    },
+    {
+      "device": "SimpleHome_XCS7_1002_WHT_Security_Camera",
+      "true_class": "mirai_scan",
+      "p_attack": 0.9999775886535645,
+      "reasons": [
+        {
+          "feature": "MI_dir_L0.1_weight",
+          "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~10 s",
+          "value": 1868.704833984375,
+          "typical_benign": 3.497897148132324,
+          "direction": "higher",
+          "contribution": 3.097501516342163
+        },
+        {
+          "feature": "H_L0.01_weight",
+          "description": "packet rate of traffic sent from the device's IP, over the last ~1 min",
+          "value": 15969.609375,
+          "typical_benign": 27.337209701538086,
+          "direction": "higher",
+          "contribution": 3.026592254638672
+        },
+        {
+          "feature": "MI_dir_L0.01_weight",
+          "description": "packet rate of traffic sent by the device (same MAC and IP), over the last ~1 min",
+          "value": 15969.609375,
+          "typical_benign": 27.337209701538086,
+          "direction": "higher",
+          "contribution": 1.2766220569610596
+        }
+      ]
+    }
+  ],
+  "calibration": {
+    "raw": {
+      "ece": 0.00021438776444161279,
+      "brier": 0.0001992392644751817
+    },
+    "isotonic": {
+      "ece": 0.0002304811872191198,
+      "brier": 0.00018821469311712698
+    }
+  }
+}

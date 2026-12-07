@@ -1,0 +1,84 @@
+{
+  "single_flow_benign": {
+    "p50_ms": 11.006187531165779,
+    "p95_ms": 19.905951741384342,
+    "p99_ms": 43.89359385531849,
+    "n": 300
+  },
+  "single_flow_attack_with_explanation": {
+    "p50_ms": 20.048167003551498,
+    "p95_ms": 36.13942704687362,
+    "p99_ms": 72.02267198474141,
+    "n": 300
+  },
+  "single_flow_attack_no_explanation": {
+    "p50_ms": 18.63850001245737,
+    "p95_ms": 22.824066955945472,
+    "p99_ms": 64.89077956299293,
+    "n": 300
+  },
+  "batch_64_flows_per_s": 375.73668607779337,
+  "batch_256_flows_per_s": 1327.9595496317813,
+  "batch_1024_flows_per_s": 3610.116496555977,
+  "model_files_kb": {
+    "benign_reference.json": 34.4,
+    "calibrator_binary.joblib": 97.9,
+    "device_profiles.joblib": 20317.5,
+    "feature_names.json": 1.9,
+    "xgboost_binary.json": 366.8,
+    "xgboost_binary_with_artifacts.json": 285.1,
+    "xgboost_multiclass.json": 2080.3,
+    "xgboost_multiclass_with_artifacts.json": 1729.2
+  },
+  "model_total_kb": 24913.1,
+  "load_seconds": 0.93,
+  "model_memory_mb": 163.6,
+  "process_rss_mb": 1628.3,
+  "machine": "arm64, 8 CPUs, Python 3.14.7",
+  "end_to_end_mqtt": {
+    "anomaly_on": {
+      "flows": 15000,
+      "alerts": 6217,
+      "alerts_by_severity": {
+        "high": 3577,
+        "low": 66,
+        "medium": 2574
+      },
+      "feedback": {},
+      "replay_precision_by_severity": {
+        "high": 1.0,
+        "low": 0.0,
+        "medium": 0.9996114996114996
+      },
+      "mqtt": {
+        "broker": "localhost:1883",
+        "connected": true,
+        "flows_scored": 15000,
+        "queue_depth": 0,
+        "errors": 0,
+        "latency_ms_p50": 310.41038036346436,
+        "latency_ms_p95": 529.9023866653442
+      }
+    },
+    "anomaly_off": {
+      "flows": 15000,
+      "alerts": 6151,
+      "alerts_by_severity": {
+        "medium": 6151
+      },
+      "feedback": {},
+      "replay_precision_by_severity": {
+        "medium": 0.9998374248089742
+      },
+      "mqtt": {
+        "broker": "localhost:1883",
+        "connected": true,
+        "flows_scored": 15000,
+        "queue_depth": 0,
+        "errors": 0,
+        "latency_ms_p50": 36.30852699279785,
+        "latency_ms_p95": 90.13519287109375
+      }
+    }
+  }
+}

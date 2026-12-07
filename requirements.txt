@@ -1,0 +1,16 @@
+# Tested on Python 3.14 (macOS arm64)
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+fastapi==0.165.2
+uvicorn==0.56.0
+httpx==0.29.0
+paho-mqtt==2.2.0
+psutil==7.2.2
+streamlit==1.68.0
+altair==6.4.0
+pytest==9.2.0

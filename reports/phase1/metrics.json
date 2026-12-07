@@ -1,0 +1,1232 @@
+{
+  "meta": {
+    "seed": 42,
+    "rows": 847447,
+    "features": 105,
+    "artifact_features_dropped": true,
+    "python": "3.14.7",
+    "machine": "arm64"
+  },
+  "results": [
+    {
+      "accuracy": 0.9958138859125002,
+      "macro_precision": 0.9954265918496071,
+      "macro_recall": 0.9943799967880909,
+      "macro_f1": 0.9949014651700542,
+      "per_class": {
+        "benign": {
+          "precision": 0.994513291079368,
+          "recall": 0.9909822157984038,
+          "f1": 0.9927446135444373,
+          "support": 31826
+        },
+        "attack": {
+          "precision": 0.9963398926198462,
+          "recall": 0.9977777777777778,
+          "f1": 0.997058316795671,
+          "support": 78300
+        }
+      },
+      "confusion_matrix": [
+        [
+          31539,
+          287
+        ],
+        [
+          174,
+          78126
+        ]
+      ],
+      "fpr": 0.00901778420159618,
+      "fnr": 0.0022222222222222222,
+      "attack_precision": 0.9963398926198462,
+      "attack_recall": 0.9977777777777778,
+      "false_alerts": 287,
+      "missed_attacks": 174,
+      "roc_auc": 0.9981292470817733,
+      "pr_auc": 0.9991590408751828,
+      "protocol": "temporal",
+      "task": "binary",
+      "model": "logreg",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 2.96,
+      "predict_us_per_row_batch": 1.963,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0015527950310559005,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.032067676568955344,
+        "Philips_B120N10_Baby_Monitor": 0.0013169446883230904,
+        "Provision_PT_737E_Security_Camera": 0.0037128712871287127,
+        "Provision_PT_838_Security_Camera": 0.007497656982193065,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.01915455746367239,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.0027580772261623326
+      }
+    },
+    {
+      "accuracy": 0.999854711875488,
+      "macro_precision": 0.9998139140418512,
+      "macro_recall": 0.9998325557575639,
+      "macro_f1": 0.9998232343246798,
+      "per_class": {
+        "benign": {
+          "precision": 0.9997172301118512,
+          "recall": 0.9997800540438635,
+          "f1": 0.9997486410908977,
+          "support": 31826
+        },
+        "attack": {
+          "precision": 0.9999105979718511,
+          "recall": 0.9998850574712643,
+          "f1": 0.9998978275584618,
+          "support": 78300
+        }
+      },
+      "confusion_matrix": [
+        [
+          31819,
+          7
+        ],
+        [
+          9,
+          78291
+        ]
+      ],
+      "fpr": 0.00021994595613649217,
+      "fnr": 0.00011494252873563218,
+      "attack_precision": 0.9999105979718511,
+      "attack_recall": 0.9998850574712643,
+      "false_alerts": 7,
+      "missed_attacks": 9,
+      "roc_auc": 0.9999654446885079,
+      "pr_auc": 0.9999747731439461,
+      "protocol": "temporal",
+      "task": "binary",
+      "model": "random_forest",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 178.5,
+      "predict_us_per_row_batch": 2.666,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.0003934684241589612,
+        "Philips_B120N10_Baby_Monitor": 0.00021949078138718174,
+        "Provision_PT_737E_Security_Camera": 0.0,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.001182033096926714
+      }
+    },
+    {
+      "accuracy": 0.9997911483210141,
+      "macro_precision": 0.9997039992455286,
+      "macro_recall": 0.9997878558852779,
+      "macro_f1": 0.9997459159243118,
+      "per_class": {
+        "benign": {
+          "precision": 0.9994974085126433,
+          "recall": 0.9997800540438635,
+          "f1": 0.9996387112989115,
+          "support": 31826
+        },
+        "attack": {
+          "precision": 0.9999105899784139,
+          "recall": 0.9997956577266922,
+          "f1": 0.9998531205497123,
+          "support": 78300
+        }
+      },
+      "confusion_matrix": [
+        [
+          31819,
+          7
+        ],
+        [
+          16,
+          78284
+        ]
+      ],
+      "fpr": 0.00021994595613649217,
+      "fnr": 0.00020434227330779056,
+      "attack_precision": 0.9999105899784139,
+      "attack_recall": 0.9997956577266922,
+      "false_alerts": 7,
+      "missed_attacks": 16,
+      "roc_auc": 0.9999734588112774,
+      "pr_auc": 0.9999789992130275,
+      "protocol": "temporal",
+      "task": "binary",
+      "model": "xgboost",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 18.4,
+      "predict_us_per_row_batch": 0.764,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.0003934684241589612,
+        "Philips_B120N10_Baby_Monitor": 0.00021949078138718174,
+        "Provision_PT_737E_Security_Camera": 0.0,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.001182033096926714
+      },
+      "best_iteration": 101,
+      "model_file": "xgboost_binary.json",
+      "model_kb": 366.8
+    },
+    {
+      "accuracy": 0.9999370663478029,
+      "macro_precision": 0.9999314988795203,
+      "macro_recall": 0.9999153356151319,
+      "macro_f1": 0.9999234168154749,
+      "per_class": {
+        "benign": {
+          "precision": 0.9999183117767189,
+          "recall": 0.9998638603752008,
+          "f1": 0.9998910853346403,
+          "support": 36727
+        },
+        "attack": {
+          "precision": 0.9999446859823217,
+          "recall": 0.999966810855063,
+          "f1": 0.9999557482963094,
+          "support": 90391
+        }
+      },
+      "confusion_matrix": [
+        [
+          36722,
+          5
+        ],
+        [
+          3,
+          90388
+        ]
+      ],
+      "fpr": 0.00013613962479919406,
+      "fnr": 3.318914493699594e-05,
+      "attack_precision": 0.9999446859823217,
+      "attack_recall": 0.999966810855063,
+      "false_alerts": 5,
+      "missed_attacks": 3,
+      "roc_auc": 0.999984369795685,
+      "pr_auc": 0.999987323709853,
+      "protocol": "random",
+      "task": "binary",
+      "model": "xgboost",
+      "n_train": 593212,
+      "n_val": 127117,
+      "n_test": 127118,
+      "fit_seconds": 27.51,
+      "predict_us_per_row_batch": 1.325,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0002626740215392698,
+        "Ecobee_Thermostat": 0.0,
+        "Ennio_Doorbell": 0.00017132088401576153,
+        "Philips_B120N10_Baby_Monitor": 0.0,
+        "Provision_PT_737E_Security_Camera": 0.0,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0005691519635742744,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.0003354579000335458
+      },
+      "best_iteration": 170
+    },
+    {
+      "accuracy": 0.7777908940667962,
+      "macro_precision": 0.6991489211349461,
+      "macro_recall": 0.7291458178543951,
+      "macro_f1": 0.6602542783300127,
+      "per_class": {
+        "benign": {
+          "precision": 0.9994630618110609,
+          "recall": 0.9942814051404512,
+          "f1": 0.9968655000236268,
+          "support": 31826
+        },
+        "gafgyt_combo": {
+          "precision": 0.5057977736549165,
+          "recall": 0.9982835564709921,
+          "f1": 0.6714126293916188,
+          "support": 8739
+        },
+        "gafgyt_junk": {
+          "precision": 0.4838709677419355,
+          "recall": 0.001763668430335097,
+          "f1": 0.003514526710402999,
+          "support": 8505
+        },
+        "gafgyt_scan": {
+          "precision": 0.9913575801224342,
+          "recall": 0.9965009652509652,
+          "f1": 0.9939226186894519,
+          "support": 8288
+        },
+        "gafgyt_tcp": {
+          "precision": 0.4966780190944113,
+          "recall": 0.999325994158616,
+          "f1": 0.6635587215156827,
+          "support": 8902
+        },
+        "gafgyt_udp": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 9006
+        },
+        "mirai_ack": {
+          "precision": 0.8118811881188119,
+          "recall": 0.2597178232076015,
+          "f1": 0.393542757417103,
+          "support": 6946
+        },
+        "mirai_scan": {
+          "precision": 0.9978143668949438,
+          "recall": 1.0,
+          "f1": 0.9989059878929327,
+          "support": 6848
+        },
+        "mirai_syn": {
+          "precision": 0.9854970430864545,
+          "recall": 0.9998571428571429,
+          "f1": 0.9926251595518366,
+          "support": 7000
+        },
+        "mirai_udp": {
+          "precision": 0.5556578506863074,
+          "recall": 0.9249094455280022,
+          "f1": 0.6942382097668096,
+          "support": 7178
+        },
+        "mirai_udpplain": {
+          "precision": 0.8626202812731311,
+          "recall": 0.8459639953542393,
+          "f1": 0.8542109506706737,
+          "support": 6888
+        }
+      },
+      "confusion_matrix": [
+        [
+          31644,
+          36,
+          0,
+          54,
+          19,
+          54,
+          0,
+          14,
+          3,
+          1,
+          1
+        ],
+        [
+          0,
+          8724,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          8472,
+          15,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          2,
+          8259,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          7
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          8896,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          10,
+          0,
+          0,
+          0,
+          8996,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1804,
+          0,
+          94,
+          4327,
+          720
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6999,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          338,
+          0,
+          0,
+          6639,
+          200
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          80,
+          0,
+          0,
+          981,
+          5827
+        ]
+      ],
+      "fpr": 0.005718594859548796,
+      "fnr": 0.00021711366538952745,
+      "attack_precision": 0.9976804944879882,
+      "attack_recall": 0.9997828863346104,
+      "false_alerts": 182,
+      "missed_attacks": 17,
+      "roc_auc": 0.9997430585000064,
+      "pr_auc": 0.9999004020079526,
+      "protocol": "temporal",
+      "task": "multiclass",
+      "model": "logreg",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 48.27,
+      "predict_us_per_row_batch": 2.055,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.01613220539051741,
+        "Philips_B120N10_Baby_Monitor": 0.007682177348551361,
+        "Provision_PT_737E_Security_Camera": 0.0019801980198019802,
+        "Provision_PT_838_Security_Camera": 0.0021087160262417996,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.012549537648612946,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.0035460992907801418
+      }
+    },
+    {
+      "accuracy": 0.8407278935038047,
+      "macro_precision": 0.7273638695416014,
+      "macro_recall": 0.8178973772358806,
+      "macro_f1": 0.757626297314122,
+      "per_class": {
+        "benign": {
+          "precision": 0.9995288056794622,
+          "recall": 0.9997800540438635,
+          "f1": 0.9996544140747722,
+          "support": 31826
+        },
+        "gafgyt_combo": {
+          "precision": 0.5067849686847599,
+          "recall": 1.0,
+          "f1": 0.6726705923103568,
+          "support": 8739
+        },
+        "gafgyt_junk": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8505
+        },
+        "gafgyt_scan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 8288
+        },
+        "gafgyt_tcp": {
+          "precision": 0.4969832402234637,
+          "recall": 0.999325994158616,
+          "f1": 0.6638310573837773,
+          "support": 8902
+        },
+        "gafgyt_udp": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 9006
+        },
+        "mirai_ack": {
+          "precision": 0.997845137192932,
+          "recall": 1.0,
+          "f1": 0.9989214064859423,
+          "support": 6946
+        },
+        "mirai_scan": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 6848
+        },
+        "mirai_syn": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 7000
+        },
+        "mirai_udp": {
+          "precision": 0.9998604131769961,
+          "recall": 0.997910281415436,
+          "f1": 0.9988843954818017,
+          "support": 7178
+        },
+        "mirai_udpplain": {
+          "precision": 1.0,
+          "recall": 0.9998548199767712,
+          "f1": 0.9999274047186932,
+          "support": 6888
+        }
+      },
+      "confusion_matrix": [
+        [
+          31819,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8739,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8505,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          8288,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          8896,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          0,
+          8997,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6946,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15,
+          0,
+          0,
+          7163,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6887
+        ]
+      ],
+      "fpr": 0.00021994595613649217,
+      "fnr": 0.00019157088122605365,
+      "attack_precision": 0.999910591120421,
+      "attack_recall": 0.999808429118774,
+      "false_alerts": 7,
+      "missed_attacks": 15,
+      "roc_auc": 0.9999416611509631,
+      "pr_auc": 0.9999617145484381,
+      "protocol": "temporal",
+      "task": "multiclass",
+      "model": "random_forest",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 192.6,
+      "predict_us_per_row_batch": 5.119,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.0003934684241589612,
+        "Philips_B120N10_Baby_Monitor": 0.00021949078138718174,
+        "Provision_PT_737E_Security_Camera": 0.0,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.001182033096926714
+      }
+    },
+    {
+      "accuracy": 0.8351343007100958,
+      "macro_precision": 0.7262681362330258,
+      "macro_recall": 0.8115284090096027,
+      "macro_f1": 0.7548498785693436,
+      "per_class": {
+        "benign": {
+          "precision": 0.9996858112353902,
+          "recall": 0.9997486331929869,
+          "f1": 0.9997172212272599,
+          "support": 31826
+        },
+        "gafgyt_combo": {
+          "precision": 0.4881396748946418,
+          "recall": 0.9277949422130679,
+          "f1": 0.639709653240759,
+          "support": 8739
+        },
+        "gafgyt_junk": {
+          "precision": 0.00473186119873817,
+          "recall": 0.0003527336860670194,
+          "f1": 0.000656526972316446,
+          "support": 8505
+        },
+        "gafgyt_scan": {
+          "precision": 1.0,
+          "recall": 0.9998793436293436,
+          "f1": 0.9999396681749623,
+          "support": 8288
+        },
+        "gafgyt_tcp": {
+          "precision": 0.4968167094828549,
+          "recall": 0.999325994158616,
+          "f1": 0.663682482840943,
+          "support": 8902
+        },
+        "gafgyt_udp": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 9006
+        },
+        "mirai_ack": {
+          "precision": 1.0,
+          "recall": 0.9998560322487763,
+          "f1": 0.9999280109423367,
+          "support": 6946
+        },
+        "mirai_scan": {
+          "precision": 0.9998539932836911,
+          "recall": 1.0,
+          "f1": 0.9999269913119662,
+          "support": 6848
+        },
+        "mirai_syn": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 7000
+        },
+        "mirai_udp": {
+          "precision": 0.9997214484679666,
+          "recall": 1.0,
+          "f1": 0.9998607048335423,
+          "support": 7178
+        },
+        "mirai_udpplain": {
+          "precision": 1.0,
+          "recall": 0.9998548199767712,
+          "f1": 0.9999274047186932,
+          "support": 6888
+        }
+      },
+      "confusion_matrix": [
+        [
+          31818,
+          0,
+          0,
+          0,
+          7,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8108,
+          631,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8502,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          8287,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          0,
+          8896,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          9003,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6945,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7000,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7178,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          6887
+        ]
+      ],
+      "fpr": 0.00025136680701313394,
+      "fnr": 0.0001277139208173691,
+      "attack_precision": 0.9998978262535442,
+      "attack_recall": 0.9998722860791827,
+      "false_alerts": 8,
+      "missed_attacks": 10,
+      "roc_auc": 0.9999517744112925,
+      "pr_auc": 0.9999676940409462,
+      "protocol": "temporal",
+      "task": "multiclass",
+      "model": "xgboost",
+      "n_train": 593257,
+      "n_val": 110175,
+      "n_test": 110126,
+      "fit_seconds": 76.17,
+      "predict_us_per_row_batch": 2.713,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0,
+        "Ecobee_Thermostat": 0.0005868544600938967,
+        "Ennio_Doorbell": 0.0003934684241589612,
+        "Philips_B120N10_Baby_Monitor": 0.00021949078138718174,
+        "Provision_PT_737E_Security_Camera": 0.00024752475247524753,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.001182033096926714
+      },
+      "best_iteration": 46,
+      "model_file": "xgboost_multiclass.json",
+      "model_kb": 2080.3
+    },
+    {
+      "accuracy": 0.9181154517849557,
+      "macro_precision": 0.9428072099999507,
+      "macro_recall": 0.9089995059826493,
+      "macro_f1": 0.8785523927645393,
+      "per_class": {
+        "benign": {
+          "precision": 0.9999455397015575,
+          "recall": 0.9998638603752008,
+          "f1": 0.9999046983703421,
+          "support": 36727
+        },
+        "gafgyt_combo": {
+          "precision": 1.0,
+          "recall": 0.999900882148875,
+          "f1": 0.9999504386182286,
+          "support": 10089
+        },
+        "gafgyt_junk": {
+          "precision": 0.9991858335029513,
+          "recall": 1.0,
+          "f1": 0.9995927509672164,
+          "support": 9818
+        },
+        "gafgyt_scan": {
+          "precision": 1.0,
+          "recall": 0.9997909698996655,
+          "f1": 0.9998954740252953,
+          "support": 9568
+        },
+        "gafgyt_tcp": {
+          "precision": 0.4970001935359009,
+          "recall": 0.9995134766955337,
+          "f1": 0.6638875424139602,
+          "support": 10277
+        },
+        "gafgyt_udp": {
+          "precision": 0.875,
+          "recall": 0.0006732711359045878,
+          "f1": 0.0013455069678039405,
+          "support": 10397
+        },
+        "mirai_ack": {
+          "precision": 1.0,
+          "recall": 0.9998752650617438,
+          "f1": 0.9999376286409281,
+          "support": 8017
+        },
+        "mirai_scan": {
+          "precision": 0.9998734977862113,
+          "recall": 0.9997470275739945,
+          "f1": 0.9998102586806653,
+          "support": 7906
+        },
+        "mirai_syn": {
+          "precision": 1.0,
+          "recall": 0.9998762529389927,
+          "f1": 0.9999381226409256,
+          "support": 8081
+        },
+        "mirai_udp": {
+          "precision": 1.0,
+          "recall": 0.9998793145063963,
+          "f1": 0.9999396536117313,
+          "support": 8286
+        },
+        "mirai_udpplain": {
+          "precision": 0.999874245472837,
+          "recall": 0.999874245472837,
+          "f1": 0.999874245472837,
+          "support": 7952
+        }
+      },
+      "confusion_matrix": [
+        [
+          36722,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          10088,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9818,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          9566,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          0,
+          10272,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          10387,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          8016,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          7904,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          8080,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          8285,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          7951
+        ]
+      ],
+      "fpr": 0.00013613962479919406,
+      "fnr": 2.212609662466396e-05,
+      "attack_precision": 0.999944686594243,
+      "attack_recall": 0.9999778739033753,
+      "false_alerts": 5,
+      "missed_attacks": 2,
+      "roc_auc": 0.9999842947909465,
+      "pr_auc": 0.999987286492225,
+      "protocol": "random",
+      "task": "multiclass",
+      "model": "xgboost",
+      "n_train": 593212,
+      "n_val": 127117,
+      "n_test": 127118,
+      "fit_seconds": 226.53,
+      "predict_us_per_row_batch": 9.643,
+      "fpr_by_device": {
+        "Danmini_Doorbell": 0.0002626740215392698,
+        "Ecobee_Thermostat": 0.0,
+        "Ennio_Doorbell": 0.00017132088401576153,
+        "Philips_B120N10_Baby_Monitor": 0.0,
+        "Provision_PT_737E_Security_Camera": 0.0,
+        "Provision_PT_838_Security_Camera": 0.0,
+        "Samsung_SNH_1011_N_Webcam": 0.0,
+        "SimpleHome_XCS7_1002_WHT_Security_Camera": 0.0005691519635742744,
+        "SimpleHome_XCS7_1003_WHT_Security_Camera": 0.0003354579000335458
+      },
+      "best_iteration": 190
+    }
+  ]
+}

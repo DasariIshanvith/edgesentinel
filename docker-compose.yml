@@ -1,0 +1,39 @@
+# docker compose up --build                    broker + API + dashboard
+# docker compose --profile demo up --build     ...plus the dataset replayer
+# Train first (models/ and data/processed/ must exist): see README.
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    ports: ["1883:1883"]
+    volumes: ["./deploy/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro"]
+
+  api:
+    build: .
+    environment:
+      EDGESENTINEL_MQTT_HOST: mosquitto
+      EDGESENTINEL_DB: /app/data/edgesentinel.db
+    volumes: ["./models:/app/models:ro", "./data:/app/data"]
+    ports: ["8000:8000"]
+    depends_on: [mosquitto]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      retries: 6
+
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "dashboard/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    environment:
+      EDGESENTINEL_API: http://api:8000
+    volumes: ["./reports:/app/reports:ro"]
+    ports: ["8501:8501"]
+    depends_on:
+      api: {condition: service_healthy}
+
+  replay:
+    build: .
+    profiles: ["demo"]
+    command: ["python", "-m", "edgesentinel.stream.replay", "--host", "mosquitto", "--rate", "300", "--loop", "--limit", "10000000"]
+    volumes: ["./models:/app/models:ro", "./data:/app/data:ro"]
+    depends_on:
+      api: {condition: service_healthy}
